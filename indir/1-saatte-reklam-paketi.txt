@@ -1,0 +1,51 @@
+================================================================
+EMRAHONLINE — 1 SAATTE REKLAM VİDEOSU BAŞLANGIÇ PAKETİ
+YouTube: @emrah-online · Güncel Doğrulama: Aralık 2026
+================================================================
+
+1) 4 SÜTUNLU SENARYO TABLOSU PROMPTU
+----------------------------------------------------------------
+[ÜRÜN ADIN VE TEK ANA FAYDASI] için 20 saniyelik, sade Türkçe bir
+ürün reklamı senaryosu yaz. Bana düz metin değil, 4 sütunlu tablo ver:
+- 1. Sütun: Saniye aralığı (0-3 Kanca, 3-8 Ürün, 8-15 Kanıt, 15-20 Çağrı)
+- 2. Sütun: Ekranda tam olarak ne görünecek?
+- 3. Sütun: Kamera hareketi (klip başına YALNIZCA TEK hareket)
+- 4. Sütun: Kısa, doğal Türkçe seslendirme metni (45-55 kelime)
+
+2) 4 PARÇALI STÜDYO FOTOĞRAF FORMÜLÜ
+----------------------------------------------------------------
+Önce kendi telefonunla çektiğin net ürün fotoğrafını referans ver:
+1. Ürün / Özne: Referanstaki ürünün rengini, kapağını ve şeklini koru,
+   uydurma yazı veya logo ekleme.
+2. Ortam: Koyu doğal taş masa yüzeyi, sade arka plan.
+3. Işık: Yumuşak sıcak yan stüdyo ışığı, kenarda hafif parıltı.
+4. Lens & Açı: 85mm makro yakın çekim, arka plan hafif bulanık.
+
+3) TEK HAREKETLİ VİDEO PROMPTLARI (GOOGLE FLOW / VEO)
+----------------------------------------------------------------
+- Klip 1 (Yakınlaşma): Çok yavaş, pürüzsüz ileri yaklaşma (slow push-in).
+- Klip 2 (Canlılık): Kamera sabit, sadece açık üründen sıcak ışıkta yükselen buhar.
+- Klip 3 (Kaydırma): Sabit yükseklikte soldan sağa yavaş kaydırma (slow slider pan).
+
+4) 60 DAKİKALIK ÇALIŞMA PLANI
+----------------------------------------------------------------
+[ ] 00-10 dk : 4 sütunlu senaryo tablosu
+[ ] 10-25 dk : Aynı ürünün 4 tutarlı sabit fotoğrafı
+[ ] 25-40 dk : 4 kısa klip (her klipte tek kamera hareketi)
+[ ] 40-50 dk : Seslendirme + telifsiz fon müziği (-18 dB) + CC0 efektler
+[ ] 50-60 dk : 2-3 sn kesim ritmi, iri başlık, renk eşitleme, -14 LUFS çıktı
+
+5) TİCARİ LİSANS KONTROLÜ (ARALIK 2026)
+----------------------------------------------------------------
+TİCARİ GÜVENLİ & ÜCRETSİZ:
+- Chatterbox TTS (MIT açık kaynak): https://github.com/resemble-ai/chatterbox
+- DaVinci Resolve (Ücretsiz): https://www.blackmagicdesign.com/products/davinciresolve
+- YouTube Ses Kitaplığı & CC0 müzik/efekt arşivleri
+
+DİKKAT — ÜCRETSİZ PLANINDA TİCARİ HAK YOK:
+- Suno Free: Ticari hak yok; ücretliye geçsen bile eski şarkıya hak gelmez.
+- ElevenLabs Free: "non-commercial" — atıf yazsan bile reklamda geçmez.
+- Kling AI Free: Filigranlı + sadece kişisel deneme.
+- Google Flow (Veo 3.1 Lite): Günde 50 ücretsiz kredi (~5 klip), devretmez.
+  Plus $4,99/ay · Pro $19,99/ay (https://labs.google/flow)
+================================================================
