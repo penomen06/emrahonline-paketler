@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vibe Coding Başlangıç Paketi (0 TL Uygulama Rehberi) — Emrahonline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --dark:#0f1a31; --navy:#14213d; --bg:#f5f2ec; --card:#fff; --acc:#e4572e; --yel:#ffd23f; --grn:#2a9d8f; --ink:#111; --mute:#4b5563; --line:#d8d1c3; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); background-image:linear-gradient(rgba(20,33,61,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,0.06) 1px,transparent 1px); background-size:40px 40px; color:var(--navy); line-height:1.6; }
+    .mono { font-family:'IBM Plex Mono',monospace; }
+    .osw { font-family:'Oswald',sans-serif; text-transform:uppercase; }
+    .ser { font-family:'Instrument Serif',serif; font-style:italic; color:var(--acc); font-weight:400; text-transform:none; }
+    .topbar { background:var(--dark); color:#fff; border-bottom:4px solid var(--acc); padding:14px 24px; }
+    .topbar-in { max-width:1040px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { text-decoration:none; color:#fff; display:inline-flex; align-items:center; gap:10px; }
+    .brand b { background:var(--acc); padding:4px 12px; font-size:20px; }
+    main { max-width:1040px; margin:0 auto; padding:40px 24px 80px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+    .btn { padding:11px 20px; font-weight:700; text-decoration:none; border:2px solid var(--navy); cursor:pointer; font-size:15px; background:var(--card); color:var(--navy); }
+    .btn-acc { background:var(--acc); color:#fff; border-color:var(--acc); }
+    .box { margin-top:32px; background:var(--card); border:3px solid var(--navy); box-shadow:8px 8px 0 var(--navy); padding:24px; overflow-x:auto; }
+    .box-head { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+    .box-head h2 { font-size:26px; }
+    .cp-btn { padding:6px 14px; background:var(--navy); color:var(--yel); border:none; font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:700; cursor:pointer; }
+    .cp-btn:hover { background:var(--acc); color:#fff; }
+    pre { background:#0f1a31; color:#f5f2ec; padding:18px; overflow-x:auto; font-family:'IBM Plex Mono',monospace; font-size:14px; line-height:1.65; white-space:pre-wrap; border-left:6px solid var(--acc); }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; min-width:640px; }
+    th, td { border:2px solid var(--navy); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:var(--navy); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+    tr:nth-child(even) td { background:#faf8f4; }
+    .tag { display:inline-block; padding:2px 8px; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:700; }
+    .t-free { background:var(--grn); color:#fff; }
+    .t-lim { background:var(--yel); color:var(--ink); }
+    .chk-list { list-style:none; display:grid; gap:10px; }
+    .chk-list label { display:flex; align-items:flex-start; gap:12px; padding:10px 14px; background:var(--bg); border:2px solid var(--line); cursor:pointer; font-weight:600; }
+    .chk-list input { width:20px; height:20px; margin-top:2px; accent-color:var(--acc); }
+    @media print { .topbar, .actions, .cp-btn { display:none !important; } body { background:#fff; } .box { box-shadow:none; break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="index.html"><b class="osw">EMRAHONLINE</b><span class="mono" style="font-size:13px;">← Tüm Paketler</span></a>
+      <span class="mono" style="font-size:13px; color:var(--yel);">BÖLÜM 06 · VIBE CODING 0 TL PAKETİ</span>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="osw" style="font-size:clamp(34px,5vw,56px); line-height:1.05;">VIBE CODING <span class="ser">başlangıç paketi</span></h1>
+    <p style="margin-top:10px; color:var(--mute); font-size:17px;">Kod bilmeden 20 dakikada çalışan ilk uygulamanı yapmak için 4 parçalı altın başlangıç promptu, Aralık 2026 ücretsiz araç sınır tablosu, hata düzeltme şablonu ve yayın öncesi güvenlik kontrol listesi.</p>
+
+    <div class="actions">
+      <a class="btn btn-acc mono" href="indir/vibe-coding-baslangic-paketi.txt" download>↓ TÜM PAKETİ İNDİR (.TXT)</a>
+      <button class="btn mono" onclick="window.print()">🖨 YAZDIR / PDF KAYDET</button>
+    </div>
+
+    <section class="box">
+      <div class="box-head">
+        <h2 class="osw">1. 4 PARÇALI ALTIN VIBE CODING PROMPTU</h2>
+        <button class="cp-btn" onclick="kopyala('p1', this)">KOPYALA</button>
+      </div>
+      <pre id="p1">[1. AMAÇ]
+Telefon ve bilgisayarda sorunsuz çalışan sade bir [UYGULAMA FİKRİ — örn: Aylık Bütçe Takip] web uygulaması yap.
+
+[2. EKRANLAR VE İŞLEV (EN FAZLA 3 ANA ÖZELLİK)]
+- Özellik 1: [örn: Tutar, açıklama ve kategori girip tek tıkla ekleme]
+- Özellik 2: [örn: Kategoriye göre aylık toplam kartları ve sade çubuk grafik]
+- Özellik 3: [örn: Kayıt silme ve tek tıkla CSV dışa aktarma]
+İlk sürümde üyelik, giriş ekranı veya ödeme sistemi EKLEME.
+
+[3. TASARIM KURALI]
+Sade sıcak krem zemin (#f5f2ec), yüksek kontrastlı koyu lacivert yazılar (#14213d), tek vurgu rengi (#e4572e), mobilde tek sütun okunaklı düzen, gereksiz animasyon yok.
+
+[4. VERİ VE TEST]
+Verileri şimdilik tarayıcı localStorage'ında sakla. Sayfa ilk açıldığında uygulamanın dolu görünmesi için 3 gerçekçi Türkçe örnek kayıt ekle.</pre>
+    </section>
+
+    <section class="box">
+      <div class="box-head">
+        <h2 class="osw">2. ARALIK 2026 ÜCRETSİZ VIBE CODING ARAÇ TABLOSU</h2>
+        <span class="mono" style="font-size:13px; color:var(--mute);">RESMÎ ÜCRETSİZ KATMANLAR · 16 ARA 2026</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Araç</th><th>Tür</th><th>Ücretsiz Durum</th><th>Ücretsiz Sınır Özeti</th><th>En İyi Kullanım</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Bolt.new</b></td><td>Tarayıcı (0 kurulum)</td><td><span class="tag t-lim">LİMİTLİ 0 TL</span></td><td>~150K günlük / ~1M aylık ücretsiz token</td><td>İlk çalışan taslağı saniyeler içinde tarayıcıda görmek</td></tr>
+          <tr><td><b>Lovable</b></td><td>Tarayıcı (0 kurulum)</td><td><span class="tag t-lim">LİMİTLİ 0 TL</span></td><td>Günde ~5 ücretsiz mesaj (herkese açık proje)</td><td>Temiz arayüz prototipi (sonra GitHub'a aktar)</td></tr>
+          <tr><td><b>Cursor (Hobby)</b></td><td>Masaüstü IDE</td><td><span class="tag t-free">0 TL PLAN</span></td><td>~2.000 Tab tamamlama + temel AI istekleri</td><td>GitHub'dan çekilen projeyi kendi bilgisayarında büyütmek</td></tr>
+          <tr><td><b>Google AI Studio &amp; Antigravity</b></td><td>Tarayıcı / Masaüstü</td><td><span class="tag t-free">0 TL PLAN</span></td><td>Ücretsiz temel kullanım ve Gemini API ücretsiz katmanı</td><td>Yerel ajanla proje geliştirme ve hızlı prototip</td></tr>
+          <tr><td><b>GitHub Pages / Vercel / Cloudflare</b></td><td>Canlı Yayın (Hosting)</td><td><span class="tag t-free">%100 0 TL</span></td><td>Ücretsiz HTTPS canlı alan adı ve otomatik yayın</td><td>Uygulamayı 2 dakikada herkesin açacağı linke dönüştürmek</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="box">
+      <div class="box-head">
+        <h2 class="osw">3. HATA DÜZELTME &amp; GÜVENLİK DENETİM PROMPTU</h2>
+        <button class="cp-btn" onclick="kopyala('p2', this)">KOPYALA</button>
+      </div>
+      <pre id="p2">[HATA DÜZELTME]
+Şu hatayı alıyorum: [KIRMIZI HATA MESAJINI OLDUĞU GİBİ YAPIŞTIR].
+Yalnızca bu hatayı düzelt; şu an düzgün çalışan diğer özelliklere ve tasarıma dokunma. Neyi neden değiştirdiğini 2 cümlede Türkçe açıkla.
+
+[YAYIN ÖNCESİ GÜVENLİK DENETİMİ]
+Bu projeyi canlıya almadan önce 3 başlıkta denetle:
+1) Tarayıcı tarafında açıkta unutulmuş API anahtarı, şifre veya gizli token var mı?
+2) Veritabanı varsa tüm tablolarda Row-Level Security (RLS) ve yetki kontrolü aktif mi?
+3) Eklenen tüm kütüphane/paket adları gerçek ve resmî depolarda mevcut mu (slopsquatting riski)?
+Bulduğun riskleri önem sırasına göre listele ve düzelt.</pre>
+    </section>
+
+    <section class="box">
+      <div class="box-head">
+        <h2 class="osw">4. 20 DAKİKALIK YAYIN VE GÜVENLİK KONTROL LİSTESİ</h2>
+        <span class="mono" style="font-size:13px; color:var(--mute);">İŞARETLEYEREK İLERLE</span>
+      </div>
+      <ul class="chk-list">
+        <li><label><input type="checkbox" /> 1. Fikir kartı: Kim kullanacak, 3 ana özellik ne, ilk sürümde ne olmayacak yazıldı.</label></li>
+        <li><label><input type="checkbox" /> 2. İlk çalışan sürüm: 4 parçalı promptla üretildi ve mobilde test edildi.</label></li>
+        <li><label><input type="checkbox" /> 3. Yedekleme: Çalışan her adımda GitHub'a veya yerel klasöre yedek alındı.</label></li>
+        <li><label><input type="checkbox" /> 4. Gizli anahtar kontrolü: Hiçbir API anahtarı/şifre tarayıcı kodunda açık bırakılmadı (.env kullanıldı).</label></li>
+        <li><label><input type="checkbox" /> 5. Veritabanı &amp; paket kontrolü: RLS aktif, eklenen paketler resmî depodan doğrulandı.</label></li>
+        <li><label><input type="checkbox" /> 6. Canlı yayın: GitHub Pages veya Vercel ile HTTPS linki açılıp telefondan denendi.</label></li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    function kopyala(id, btn) {
+      navigator.clipboard.writeText(document.getElementById(id).innerText);
+      const old = btn.innerText; btn.innerText = 'KOPYALANDI ✓';
+      setTimeout(() => btn.innerText = old, 1800);
+    }
+  </script>
+</body>
+</html>
