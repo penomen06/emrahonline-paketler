@@ -1,0 +1,50 @@
+EMRAHONLINE — VIBE CODING BAŞLANGIÇ PAKETİ (0 TL UYGULAMA REHBERİ)
+Güncelleme: 16 Aralık 2026 | https://www.youtube.com/@emrah-online
+Canlı sayfa: https://penomen06.github.io/emrahonline-paketler/vibe-coding-paketi.html
+=========================================================================
+
+1. 4 PARÇALI ALTIN VIBE CODING PROMPTU
+-------------------------------------------------------------------------
+[1. AMAÇ]
+Telefon ve bilgisayarda sorunsuz çalışan sade bir [UYGULAMA FİKRİ — örn: Aylık Bütçe Takip] web uygulaması yap.
+
+[2. EKRANLAR VE İŞLEV (EN FAZLA 3 ANA ÖZELLİK)]
+- Özellik 1: [örn: Tutar, açıklama ve kategori girip tek tıkla ekleme]
+- Özellik 2: [örn: Kategoriye göre aylık toplam kartları ve sade çubuk grafik]
+- Özellik 3: [örn: Kayıt silme ve tek tıkla CSV dışa aktarma]
+İlk sürümde üyelik, giriş ekranı veya ödeme sistemi EKLEME.
+
+[3. TASARIM KURALI]
+Sade sıcak krem zemin (#f5f2ec), yüksek kontrastlı koyu lacivert yazılar (#14213d), tek vurgu rengi (#e4572e), mobilde tek sütun okunaklı düzen, gereksiz animasyon yok.
+
+[4. VERİ VE TEST]
+Verileri şimdilik tarayıcı localStorage'ında sakla. Sayfa ilk açıldığında uygulamanın dolu görünmesi için 3 gerçekçi Türkçe örnek kayıt ekle.
+
+2. ARALIK 2026 ÜCRETSİZ ARAÇ ÖZETİ
+-------------------------------------------------------------------------
+- Bolt.new: ~150K günlük / ~1M aylık ücretsiz token (tarayıcıda sıfır kurulum)
+- Lovable: Günde ~5 ücretsiz mesaj (hızlı arayüz prototipi)
+- Cursor Hobby: ~2.000 Tab tamamlama + temel AI istekleri (yerel proje kontrolü)
+- Google AI Studio & Google Antigravity: Ücretsiz temel kullanım ve ajan desteği
+- Canlı Yayın (0 TL): GitHub Pages, Vercel, Cloudflare Pages
+
+3. HATA DÜZELTME & GÜVENLİK DENETİM PROMPTU
+-------------------------------------------------------------------------
+[HATA DÜZELTME]
+Şu hatayı alıyorum: [KIRMIZI HATA MESAJINI OLDUĞU GİBİ YAPIŞTIR].
+Yalnızca bu hatayı düzelt; şu an düzgün çalışan diğer özelliklere ve tasarıma dokunma.
+
+[YAYIN ÖNCESİ GÜVENLİK DENETİMİ]
+Bu projeyi canlıya almadan önce 3 başlıkta denetle:
+1) Tarayıcı kodunda açık API anahtarı, şifre veya token var mı?
+2) Veritabanında Row-Level Security (RLS) ve yetki kuralları açık mı?
+3) Eklenen paket adları resmî depolarda gerçek mi (slopsquatting riski)?
+
+4. 20 DAKİKALIK KONTROL LİSTESİ
+-------------------------------------------------------------------------
+[ ] 1. 3 soruluk fikir kartı hazır (kim, 3 özellik, ne olmayacak)
+[ ] 2. 4 parçalı promptla çalışan ilk taslak çıktı
+[ ] 3. Her çalışan adımda GitHub / yerel yedek alındı
+[ ] 4. API anahtarları tarayıcı kodunda değil (.env / sunucu tarafı)
+[ ] 5. Veritabanı RLS açık, paketler doğrulandı
+[ ] 6. GitHub Pages / Vercel canlı linki telefondan test edildi
