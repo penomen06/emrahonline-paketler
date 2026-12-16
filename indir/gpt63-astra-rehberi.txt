@@ -1,0 +1,53 @@
+EMRAHONLINE — GPT-6.3 ASTRA & SKYDIVE REHBERİ VE ÜCRETSİZ TEST PAKETİ
+Güncelleme: 16 Aralık 2026 | https://www.youtube.com/@emrah-online
+Canlı sayfa: https://penomen06.github.io/emrahonline-paketler/gpt63-astra-paketi.html
+=========================================================================
+
+1. ARALIK 2026 GÜNCEL ERİŞİM VE FİYAT ÖZETİ
+-------------------------------------------------------------------------
+- GPT-6.3 Astra (OpenAI, 11 Ara 2026):
+  * Yenilik: Ham ses ve video anlama + Codex/API'da 24 saate kadar Sürekli Mod (Persistent Mode).
+  * Ücretsiz durum: ChatGPT ücretsiz planda doğrudan yok (ücretsizde GPT-6 Luna ailesi var).
+  * Ücretli: ChatGPT Plus ($20/ay, 6.2'ye göre 3x kullanım limiti), Pro, Business, Enterprise.
+  * API: $8 / 1M girdi tokenı ($0.40 önbellekli), $40 / 1M çıktı tokenı; sunucu hızı +%25.
+
+- Skydive (OpenAI, 15 Ara 2026):
+  * Yenilik: Ekranı canlı video gibi izleyerek 10x+ hızlı bilgisayar kontrolü + ekran üstü çizim/rehberlik.
+  * Acil durdurma: Fareyi oynat, durdur tuşuna bas veya 2x Escape / Control + Space.
+  * Erişim: Şimdilik yalnızca macOS ChatGPT uygulamasında (Pro — AEA/UK/İsviçre dışı — ve Business Premium). Windows yakında.
+
+- 0 TL Başlangıç Rotası (Bugün Türkiye'de Ücretsiz):
+  1) Günlük hızlı soru & temel kod: ChatGPT Ücretsiz (GPT-6 Luna)
+  2) Uzun Türkçe PDF, ses ve video inceleme: Google Gemini Ücretsiz & Google AI Studio
+  3) Doğal Türkçe metin düzenleme & küçük kod taslakları: Claude Ücretsiz Katman
+
+2. 5 HAZIR TEST PROMPTU
+-------------------------------------------------------------------------
+[1. VİDEO / SES İNCELEME TESTİ]
+Bu kayıt/metin içindeki 3 temel anlatım hatasını, gereksiz uzayan saniyeleri ve izleyiciyi kaçırabilecek duraksamaları zaman damgasıyla tablo halinde çıkar. Sonra 20 saniyelik daha güçlü bir açılış öner.
+
+[2. ÇOK ADIMLI GÖREV PLANI]
+Hedefim: [KENDİ İŞİNİ YAZ].
+Bana tek parça uzun bir cevap verme. Önce bu işi 5 küçük adıma böl, her adımın başarı kontrolünü yaz ve 1. adımı uygulayıp benden onay iste.
+
+[3. GÜNLÜK İŞ OTOMASYONU — SIFIR KOD]
+Haftada 3 saatimi alan şu tekrar işim var: [İŞİ YAZ].
+Bunu yalnızca ücretsiz araçlarla (Google E-Tablolar, Gmail, ücretsiz yapay zekâ katmanı) en basit nasıl hızlandırabilirim? Adım adım, teknik terim kullanmadan yaz.
+
+[4. KARŞILAŞTIRMALI DOĞRULUK TESTİ]
+[KONU] hakkında güncel 5 temel kuralı yaz. Emin olmadığın ya da tarih gerektiren her maddenin yanına "resmî kaynaktan kontrol et" notu düş. Uydurma istatistik ekleme.
+
+[5. EKRAN / UYGULAMA REHBERİ]
+[PROGRAM ADI] içinde [YAPMAK İSTEDİĞİN İŞLEM] işlemini hiç bilmeyen birine anlatır gibi menü sırasıyla 6 kısa adımda yaz. Her adımda ekranda hangi düğmeyi göreceğimi belirt.
+
+3. AJAN & EKRAN KONTROLÜ GÜVENLİK KONTROL LİSTESİ (5 KURAL)
+-------------------------------------------------------------------------
+[ ] 1. Banka, e-Devlet ve şifre yöneticisi olmayan ayrı tarayıcı profili kullan.
+[ ] 2. Mesaj gönderme, ödeme ve dosya silme adımlarında manuel onayı zorunlu tut.
+[ ] 3. Acil durdurma kısayolunu (fare hareketi / 2x Escape / Ctrl+Space) önceden dene.
+[ ] 4. Şifre, kimlik ve API anahtarlarını ekran paylaşımında veya sohbette açık bırakma.
+[ ] 5. Kod veya dosya ajanlarına tüm disk yerine tek bir proje klasörü ver.
+
+Resmî kaynaklar:
+- GPT-6.3 Astra System Card: https://deploymentsafety.openai.com/data/eval-sets/gpt-6-3-astra/
+- OpenAI: https://openai.com
