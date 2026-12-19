@@ -1,0 +1,46 @@
+EMRAHONLINE — BÖLÜM 07: CAPCUT 0 TL KURGU BAŞLANGIÇ PAKETİ (ARALIK 2026)
+Web: https://penomen06.github.io/emrahonline-paketler/capcut-kurgu-paketi.html
+Kanal: https://www.youtube.com/@emrah-online
+========================================================================
+
+1. KABA KURGUYU 3 KAT HIZLANDIRAN CAPCUT MASAÜSTÜ KISAYOLLARI
+------------------------------------------------------------------------
+- Klibi Böl (Split)            : Ctrl + B       (Mac: Cmd + B)
+- Tüm Kanalları Böl            : Ctrl + Shift+B (Mac: Cmd + Shift + B)
+- Solu Sil ve Boşluğu Kapat    : Q
+- Sağı Sil ve Boşluğu Kapat    : W
+- Oynat / Durdur               : Space
+- Zaman Çizelgesini Sığdır     : Shift + Z
+- Ana Kanal Mıknatısı Aç/Kapat : P
+- Bileşik Klip (Senkron Kilidi): Alt + G        (Mac: Option + G)
+- Geri Al / İleri Al           : Ctrl + Z / Ctrl + Shift + Z
+
+2. ARALIK 2026 CAPCUT ÜCRETSİZ vs PRO SINIRI & 0 TL ÇÖZÜMLER
+------------------------------------------------------------------------
+- Çözünürlük & Filigran : 1080p 30fps MP4 ücretsiz ve filigransızdır.
+                          Sadece sondaki otomatik CapCut bitiş logosunu sil.
+- Pro Elmas Tuzağı      : Sol üstünde mor elmas (Pro) bulunan tek bir geçiş,
+                          efekt veya yazı kullanırsan dışa aktarma kilitlenir.
+- Altyazı (0 TL Yol)    : 1) Mor elmassız temel ücretsiz yazı stili kullan.
+                          2) Metin -> Yerel Altyazılar -> İçe Aktar ile hazır
+                             .SRT dosyanı tek tıkta zaman çizelgesine al.
+- Müzik & Ses (0 TL)    : CapCut içi TikTok şarkıları YouTube'da telif atabilir.
+                          Pixabay (CC0) müzik (-24 dB) + Audacity (0 TL) kullan.
+- İleri Seviye 4K       : İleride 4K kurgu gerekirse DaVinci Resolve Free (0 TL).
+
+3. SES, RENK VE DIŞA AKTARMA STANDART AYARLARI
+------------------------------------------------------------------------
+- Proje Oranı   : Yatay YouTube 16:9 | Dikey Shorts/Reels 9:16
+- Konuşma Sesi  : -6 dB ile -12 dB arası dengeli tepe
+- Arka Plan Müz.: -22 dB ile -26 dB arası (konuşmanın altında)
+- Manuel Renk   : Ayarlama -> Kontrast (+8), Doygunluk (+7), Keskinlik (+10)
+- Dışa Aktarma  : 1080p | 30 fps | MP4 | H.264 | Bitiş logosunu SİL
+
+4. YAYIN ÖNCESİ 6 ADIM KONTROL LİSTESİ
+------------------------------------------------------------------------
+[ ] 1. Tüm ham dosyaları tek bir klasörde topladım (Medya Eksik hatası yok).
+[ ] 2. Formatı (16:9 veya 9:16) baştan seçtim, Q / W ile ölü boşlukları attım.
+[ ] 3. Her 5-7 saniyede bir B-Roll veya %100 -> %110 ölçek hareketi ekledim.
+[ ] 4. Telifsiz (Pixabay CC0) müziği -24 dB seviyesine indirdim.
+[ ] 5. Projede mor "Pro" elmaslı tek bir öğe kalmadı; sondaki logoyu sildim.
+[ ] 6. Altyazıyı temel stil veya .SRT içe aktarma ile tamamlayıp 1080p MP4 aldım.
