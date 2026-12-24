@@ -1,0 +1,36 @@
+﻿CLAUDE 5.6 ÜCRETSİZ DENEME PAKETİ (Emrahonline, 24 Aralık 2026)
+
+1. UYGULAMA: AYLIK BÜTÇE
+Bana çalışan bir aylık bütçe uygulaması yap, artifact olarak. Gelirimi yazayım, giderleri ad, tutar ve kategoriyle ekleyip silebileyim. Kalan parayı kocaman göstersin, giderleri kategoriye göre grafikle çizsin. Türkçe ve sade olsun, içinde örnek veri de bulunsun.
+Not: Benim denememde tek ay tuttu. İkinci mesaj olarak şunu yazabilirsin: “Her ayı ayrı sakla, aylar arasında geçiş yapayım.”
+
+2. EXCEL: DAĞINIK LİSTEYİ DÜZELT
+Bu, küçük bir marketin bir haftalık satış listesi, biraz dağınık tutulmuş. Bunu düzenli bir Excel dosyasına çevir, her ürünün toplam cirosunu çıkar ve en çok kazandıran ürünü söyle.
+Not: Mesajla birlikte aşağıdaki tuzaklı listeyi yükle. Hatalardan söz etme, bakalım kendisi bulacak mı.
+
+3. MESAJ: KİBAR AMA NET
+Apartmanın asansörü üç haftadır bozuk, yönetici aramalarıma dönmüyor. Yöneticiye kısa, kibar ama net bir mesaj yaz. Tarih iste ve dördüncü katta oturan yaşlı annemi de belirt.
+Not: Kendi durumunu yaz. Göndermeden önce oku: benim denememde son tarihi kendisi seçti ve söylemediğim bir ayrıntı ekledi. İstersen sonuna “Benim yazmadığım hiçbir bilgiyi ekleme” diye yaz.
+
+4. ARAŞTIRMA: KAYNAĞINI DA GÖSTER
+Web'de ara: Bugün Claude'un ücretsiz planında hangi modeller var, hangileri yalnızca ücretli planda? Kısa cevap ver ve resmî kaynakların linkini ekle.
+Not: Kendi sorunu iki noktadan sonra yaz. Sonra verdiği linke gerçekten tıkla ve karşılaştır.
+
+ÜCRETSİZ PLAN / PRO
+- Sonnet 5.6: VAR / VAR
+- Opus 5.6: YOK / VAR
+- Web araması, dosya oluşturma, hafıza: VAR / VAR
+- Artifact (küçük uygulama): VAR / VAR
+- Proje: En fazla 5 / VAR
+- Claude Code: YOK / VAR
+- Derin araştırma: YOK / VAR
+- Fiyat: 0 / Aylık 20 dolar, vergi hariç
+Güncel hâli: claude.com/pricing
+
+KONTROL LİSTESİ
+[ ] Yeni konu için yeni sohbet açtım.
+[ ] İsteğimi parça parça değil, tek mesajda ve eksiksiz yazdım.
+[ ] Dosyanın tamamını değil, lazım olan kısmını yükledim.
+[ ] Önemli konuda “web'de ara ve kaynağını göster” diye ekledim, linke de baktım.
+[ ] Yazıyı göndermeden önce okudum, benim söylemediğim bilgi var mı diye baktım.
+[ ] Sohbetlerimin model eğitiminde kullanılmasını istemiyorsam gizlilik ayarlarından kapattım.
