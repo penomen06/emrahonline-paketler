@@ -1,0 +1,84 @@
+﻿SKYDIVE KURULUMU VE HAZIR KOMUTLAR (Emrahonline, 28 Aralık 2026)
+
+KURULUM KONTROL LİSTESİ
+[ ] Aboneliğimi kontrol ettim: Plus (2 Ocak 2027 saat 21.00'e kadar deneme), Pro ya da Business Premium.
+[ ] Bilgisayarım uygun: Windows 10 sürüm 2004 veya yenisi, Windows 11 ya da macOS 26 ve üstü.
+[ ] ChatGPT masaüstü uygulamasını OpenAI'ın sitesinden ya da Microsoft Store'dan kurdum, güncelledim.
+[ ] ChatGPT Classic'i değil, ChatGPT'yi açtım.
+[ ] Aboneliğimin olduğu hesapla giriş yaptım.
+[ ] Sol menünün en altında, profilimin yanındaki Skydive düğmesine bastım.
+[ ] Ekran iznini verdim. Mac'te Ekran Kaydı ve Erişilebilirlik izinlerini açtım.
+[ ] Mikrofonu yalnızca konuşacaksam açtım.
+[ ] Kısayolu denedim: Windows'ta Ctrl + Shift + Boşluk, Mac'te Control + Boşluk.
+[ ] Durdur düğmesinin yerini öğrendim.
+
+DÜĞME YOKSA
+1. Doğru hesapta mısın? Aboneliğin hangi hesaptaysa onunla gir.
+2. Uygulamayı güncelle. Microsoft Store'dan kurduysan güncellemeye oradan bak.
+3. Uygulamayı tamamen kapat, yeniden aç.
+4. Biraz bekle. OpenAI bu hakkı hesaplara kademeli açıyor.
+
+KOMUTLAR
+
+1. SADECE GÖSTERSİN
+Bu programda yazı boyutunu nereden değiştiririm? Tıklama, sadece göster.
+Not: İlk denemen bu olsun. Hiçbir şeyi değiştirmez.
+
+2. DOSYA DÜZENİ
+Masaüstümdeki ekran görüntülerini tek bir klasöre topla. Hiçbir şeyi silme.
+Not: “Hiçbir şeyi silme” kısmını atlama.
+
+3. TABLO
+Bu tablonun başlık satırını kalın yap ve sabitle.
+Not: Tablo ekranda açık olsun.
+
+4. E-POSTA
+Bu maile kibar bir cevap yaz, salı saat üçü öner. Gönderme, bana bırak.
+Not: Göndermeden önce kendin oku.
+
+5. AÇILIŞTA ÇALIŞAN PROGRAMLAR
+Bilgisayarımda açılışta çalışan programları göster. Hiçbirini kapatma.
+Not: Neyi kapatacağına listeye bakıp sen karar ver.
+
+6. AYAR BULMAK
+Koyu temayı nereden açacağımı göster. Sen açma, ben basacağım.
+Not: Aradığın ayarın adını değiştirmen yeterli.
+
+7. SUNUM
+Bu slayttaki grafiği çubuk grafiğe çevir. Yazılara ve renklere dokunma.
+Not: Önce dosyanın bir kopyasını kaydet.
+
+8. FORM KONTROLÜ
+Bu formda boş kalan yerleri işaretle. Hiçbir yeri doldurma, gönderme.
+Not: Kimlik, kart ve şifre alanlarını kendin doldur.
+
+9. BÜYÜK İŞİ BÖLMEK
+Önce sadece rapor dosyasını aç ve dur. Devam etmem için bana sor.
+Not: Her adımda sonuca bakarsın, hatayı küçükken yakalarsın.
+
+ÖZEL TALİMAT
+Benimle Türkçe konuş. Bir şey silmeden, göndermeden ya da satın almadan önce mutlaka bana sor.
+
+NASIL DURDURULUR?
+- En kolayı ekrandaki Durdur (Stop) düğmesi.
+- Mac'te Esc tuşuna bir saniye içinde iki kez bas. İmleç yazı kutusundaysa Durdur'u kullan, yoksa taslağın silinebilir.
+- Fareyi oynatmak yalnızca duraklatabilir. Sen durunca Skydive fareyi geri alabilir.
+- İşin bitince mikrofonu kapat. Açık mikrofon, sen konuşmasan da süreden harcar.
+
+YAPTIRMA
+- Banka ve ödeme işlemleri.
+- Şifre yazmak.
+- Yedeği olmayan dosyaları silmek ya da toplu değiştirmek.
+- Müşteri listesi, hasta kaydı, şirket belgesi gibi sana ait olmayan bilgiler açıkken çalıştırmak.
+
+ÜCRETSİZ SEÇENEK: OPENSKY
+- github.com/saadkamal/opensky sayfasındaki Windows kurulum dosyasını indir. Başka siteden indirme.
+- Kur ve yapay zekâ seçiminde Keep it on this PC seçeneğini işaretle. Bir kere yaklaşık 1,9 GB indirir. Denememde bilgisayarımdaki yerel model bir soruya iki dakikada cevap veremedi. Bilgisayarın güçlü değilse hızlı olmasını bekleme.
+- Ctrl + Boşluk ile aç, komutunu yaz. Durdurmak için Stop düğmesine bas.
+
+KAYNAKLAR
+- OpenAI Yardım: Using Skydive on Mac and Windows: https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows
+- OpenAI: Skydive ile tanışın: https://openai.com/index/meet-skydive/
+- ContextBolt: kurulum rehberi: https://contextbolt.com/blog/how-to-enable-chatgpt-skydive/
+- Teknoblog: Skydive Windows'ta: https://www.teknoblog.com/chatgpt-skydive-windows-sesle-kontrol/
+- OpenSky (GitHub): https://github.com/saadkamal/opensky
