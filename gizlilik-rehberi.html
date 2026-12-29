@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatGPT, Gemini ve Claude Gizlilik Ayarları | Emrahonline</title>
+  <meta name="description" content="ChatGPT, Gemini ve Claude sohbetlerinin eğitimde kullanılmasını kapatma adımları, saklama süreleri ve yapay zekâya yazılmayacak 5 şey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --dark:#0f1a31; --navy:#14213d; --bg:#f5f2ec; --card:#fff; --acc:#e4572e; --yel:#ffd23f; --grn:#2a9d8f; --ink:#111; --mute:#4b5563; --line:#d8d1c3; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); background-image:linear-gradient(rgba(20,33,61,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,0.06) 1px,transparent 1px); background-size:40px 40px; color:var(--navy); line-height:1.6; }
+    .mono { font-family:'IBM Plex Mono',monospace; }
+    .osw { font-family:'Oswald',sans-serif; text-transform:uppercase; }
+    .ser { font-family:'Instrument Serif',serif; font-style:italic; color:var(--acc); font-weight:400; text-transform:none; }
+    .topbar { background:var(--dark); color:#fff; border-bottom:4px solid var(--acc); padding:14px 24px; }
+    .topbar-in { max-width:1040px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { text-decoration:none; color:#fff; display:inline-flex; align-items:center; gap:10px; }
+    .brand b { background:var(--acc); padding:4px 12px; font-size:20px; }
+    main { max-width:1040px; margin:0 auto; padding:40px 24px 80px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+    .btn { padding:11px 20px; font-weight:700; text-decoration:none; border:2px solid var(--navy); cursor:pointer; font-size:15px; background:var(--card); color:var(--navy); }
+    .btn-acc { background:var(--acc); color:#fff; border-color:var(--acc); }
+    .box { margin-top:32px; background:var(--card); border:3px solid var(--navy); box-shadow:8px 8px 0 var(--navy); padding:24px; overflow-x:auto; }
+    .box-head { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+    .box-head h2 { font-size:26px; }
+    .cp-btn { padding:6px 14px; background:var(--navy); color:var(--yel); border:none; font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:700; cursor:pointer; }
+    .cp-btn:hover { background:var(--acc); color:#fff; }
+    pre { background:#0f1a31; color:#f5f2ec; padding:18px; overflow-x:auto; font-family:'IBM Plex Mono',monospace; font-size:14px; line-height:1.65; white-space:pre-wrap; border-left:6px solid var(--acc); }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; min-width:640px; }
+    th, td { border:2px solid var(--navy); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:var(--navy); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+    tr:nth-child(even) td { background:#faf8f4; }
+    .tag { display:inline-block; padding:2px 8px; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:700; }
+    .t-free { background:var(--grn); color:#fff; }
+    .t-lim { background:var(--yel); color:var(--ink); }
+    .t-pro { background:var(--acc); color:#fff; }
+    .kbd { display:inline-block; padding:2px 8px; background:var(--dark); color:var(--yel); font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:13px; border:1px solid var(--navy); }
+    .chk-list { list-style:none; display:grid; gap:10px; }
+    .chk-list label { display:flex; align-items:flex-start; gap:12px; padding:10px 14px; background:var(--bg); border:2px solid var(--line); cursor:pointer; font-weight:600; }
+    .chk-list input { width:20px; height:20px; margin-top:2px; accent-color:var(--acc); }
+    @media print { .topbar, .actions, .cp-btn { display:none !important; } body { background:#fff; } .box { box-shadow:none; break-inside:avoid; } }
+      .box ol, .box ul:not(.chk-list) { margin-left:22px; display:grid; gap:6px; }
+    .box a { color:var(--navy); font-weight:600; overflow-wrap:anywhere; }
+    .note { margin-top:12px; font-weight:600; color:var(--mute); }
+    @media (max-width:600px) { table { min-width:0; font-size:13px; } th, td { padding:8px 6px; } th { font-size:11px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="rehberler/index.html"><b class="osw">EMRAHONLINE</b><span class="mono" style="font-size:13px;">← Tüm Rehberler</span></a>
+      <span class="mono" style="font-size:13px; color:var(--yel);">GİZLİLİK · ÜCRETSİZ REHBER</span>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="osw" style="font-size:clamp(34px,5vw,56px); line-height:1.05;">GİZLİLİK AYARLARI <span class="ser">ChatGPT, Gemini, Claude</span></h1>
+    <p style="margin-top:10px; color:var(--mute); font-size:17px;">Sohbetlerinin model eğitiminde kullanılmasını nereden kapatacağını, ne kadar saklandığını ve hiç yazmaman gerekenleri burada topladım.</p>
+    <div class="actions">
+      <a class="btn btn-acc mono" href="https://youtu.be/VNw7ft7S5r4">▶ VİDEOYU İZLE</a>
+      <a class="btn mono" href="rehberler/pdf/gizlilik-rehberi.pdf" download>↓ PDF İNDİR</a>
+    </div>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">KONTROL LİSTESİ</h2></div>
+      <ul class="chk-list">
+        <li><label><input type="checkbox" /> ChatGPT'de "Modeli herkes için geliştir" ayarını kapattım.</label></li>
+        <li><label><input type="checkbox" /> Gemini Geçmişi'ni kapattım ya da silme süresini 3 aya indirdim.</label></li>
+        <li><label><input type="checkbox" /> Claude'da Gizlilik bölümündeki model geliştirme ayarını kapattım.</label></li>
+        <li><label><input type="checkbox" /> ChatGPT'de eski paylaşım linklerime baktım, istemediklerimi sildim.</label></li>
+        <li><label><input type="checkbox" /> ChatGPT'nin hafızasında ne tuttuğuna baktım.</label></li>
+        <li><label><input type="checkbox" /> Hassas sohbetlerde beğen ve beğenme düğmelerine basmıyorum.</label></li>
+      </ul>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">1. CHATGPT</h2></div>
+      <ol><li>Sol alttaki profil simgene tıkla, <b>Ayarlar</b>'ı aç.</li><li><b>Veri kontrolleri</b> bölümüne gir.</li><li><b>Modeli herkes için geliştir</b> (İngilizcesi "Improve the model for everyone") seçeneğini kapat.</li></ol>
+      <p class="note">Telefonda da Ayarlar'dan Veri kontrolleri'ne gir. Ayar hesabına bağlı, bir kere kapatman yeter. Eski sohbetlerin silinmez.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">2. GEMINI</h2></div>
+      <ol><li><a href="https://myactivity.google.com/product/gemini">myactivity.google.com/product/gemini</a> adresini aç.</li><li><b>Gemini Geçmişi</b>'ni kapat. Açık kalsın istiyorsan otomatik silme süresini 18 aydan 3 aya indir.</li></ol>
+      <p class="note">Geçmiş kapalıyken de Google sohbetleri yaklaşık 2 ay tutuyor. İnsan denetçilerin incelediği sohbetler, sen silsen bile 3 yıla kadar kalabiliyor.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">3. CLAUDE</h2></div>
+      <ol><li>Adına tıkla, <b>Ayarlar</b>'a gir.</li><li><b>Gizlilik</b> bölümünü aç.</li><li><b>Help Improve our AI models</b> yazan model geliştirme ayarını kapat.</li></ol>
+      <p class="note">Açık bırakırsan sohbetlerin kimliğinden ayrılmış halde 5 yıla kadar saklanabiliyor.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">4. ESKİ PAYLAŞIM LİNKLERİ</h2></div>
+      <ol><li>ChatGPT'de <b>Ayarlar</b> ve <b>Veri kontrolleri</b> yolunu izle.</li><li><b>Paylaşılan bağlantılar</b> satırında <b>Yönet</b>'e bas.</li><li>İstemediğin linki tek tek ya da hepsini birden sil.</li></ol>
+      <p class="note">Linki bilen herkes sohbeti okuyabilir. Karşı taraf sohbeti kendi hesabına aldıysa, linki silsen de o kopya kalabilir.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">5. GEÇİCİ SOHBET</h2></div>
+      <table>
+        <thead><tr><th>UYGULAMA</th><th>ADI</th><th>EĞİTİMDE KULLANILIR MI?</th><th>NE KADAR SAKLANIR?</th></tr></thead>
+        <tbody>
+          <tr><td>ChatGPT</td><td>Geçici sohbet</td><td>Hayır</td><td>30 güne kadar</td></tr>
+          <tr><td>Gemini</td><td>Geçici sohbet</td><td>Hayır</td><td>Yaklaşık 2 ay</td></tr>
+          <tr><td>Claude</td><td>Gizli sohbet (sağ üstte hayalet simgesi)</td><td>Hayır</td><td>30 gün</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">HİÇBİR YAPAY ZEKÂYA YAZMA</h2></div>
+      <ol><li>Şifreler ve doğrulama kodları.</li><li>T.C. kimlik, pasaport ve ehliyet bilgileri.</li><li>Kart numarası, IBAN ve banka bilgileri.</li><li>Üzerinde adın olan sağlık raporları ve tahliller.</li><li>İşyerinin gizli belgeleri: müşteri listesi, sözleşme, duyurulmamış proje.</li></ol>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">BELGE PAYLAŞMADAN ÖNCE</h2><button class="cp-btn" onclick="kopyala('m1', this)">KOPYALA</button></div>
+      <pre id="m1">Aşağıdaki metinde kişi ve şirket adlarını takma adla değiştirdim. Takma adları aynen kullan, gerçek adları tahmin etmeye çalışma. Metni 5 maddede özetle:
+
+[METNİ BURAYA YAPIŞTIR]</pre>
+      <p class="note">Önce belgeyi kendin temizle: adının yerine "Ahmet", kimlik numarasının yerine "XXX", şirketin yerine "A firması" yaz.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">KAYNAKLAR</h2></div>
+      <ul><li><a href="https://help.openai.com/en/articles/7730893-data-controls-faq">OpenAI: Data Controls FAQ</a></li><li><a href="https://help.openai.com/en/articles/7925741-chatgpt-shared-links-faq">OpenAI: Shared Links FAQ</a></li><li><a href="https://help.openai.com/en/articles/5722486">OpenAI: How your data is used (beğen düğmesi)</a></li><li><a href="https://support.google.com/gemini/answer/13594961">Google: Gemini Apps Privacy Hub</a></li><li><a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data">Anthropic: Verileri ne kadar saklıyor</a></li><li><a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings">Anthropic: Model geliştirme ayarı</a></li><li><a href="https://support.claude.com/en/articles/12260368-using-incognito-chats">Anthropic: Gizli sohbet</a></li></ul>
+      <p class="note">Aralık 2026'da kontrol edildi. Menü adları değişebilir. Bu sayfanın OpenAI, Google ya da Anthropic ile bir bağı yoktur.</p>
+    </section>
+  </main>
+
+  <script>
+    function kopyala(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(txt).then(() => {
+        const eski = btn.innerText;
+        btn.innerText = 'KOPYALANDI ✓';
+        setTimeout(() => btn.innerText = eski, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
