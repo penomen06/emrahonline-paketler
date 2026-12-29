@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yapay Zekâ Uydurmasın: 5 Yol ve Hazır Cümleler | Emrahonline</title>
+  <meta name="description" content="ChatGPT, Claude ve Gemini'den daha doğru cevap almanın 5 yolu, kopyalanabilir Türkçe cümleler ve cevap kontrol listesi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --dark:#0f1a31; --navy:#14213d; --bg:#f5f2ec; --card:#fff; --acc:#e4572e; --yel:#ffd23f; --grn:#2a9d8f; --ink:#111; --mute:#4b5563; --line:#d8d1c3; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); background-image:linear-gradient(rgba(20,33,61,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,0.06) 1px,transparent 1px); background-size:40px 40px; color:var(--navy); line-height:1.6; }
+    .mono { font-family:'IBM Plex Mono',monospace; }
+    .osw { font-family:'Oswald',sans-serif; text-transform:uppercase; }
+    .ser { font-family:'Instrument Serif',serif; font-style:italic; color:var(--acc); font-weight:400; text-transform:none; }
+    .topbar { background:var(--dark); color:#fff; border-bottom:4px solid var(--acc); padding:14px 24px; }
+    .topbar-in { max-width:1040px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { text-decoration:none; color:#fff; display:inline-flex; align-items:center; gap:10px; }
+    .brand b { background:var(--acc); padding:4px 12px; font-size:20px; }
+    main { max-width:1040px; margin:0 auto; padding:40px 24px 80px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+    .btn { padding:11px 20px; font-weight:700; text-decoration:none; border:2px solid var(--navy); cursor:pointer; font-size:15px; background:var(--card); color:var(--navy); }
+    .btn-acc { background:var(--acc); color:#fff; border-color:var(--acc); }
+    .box { margin-top:32px; background:var(--card); border:3px solid var(--navy); box-shadow:8px 8px 0 var(--navy); padding:24px; overflow-x:auto; }
+    .box-head { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+    .box-head h2 { font-size:26px; }
+    .cp-btn { padding:6px 14px; background:var(--navy); color:var(--yel); border:none; font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:700; cursor:pointer; }
+    .cp-btn:hover { background:var(--acc); color:#fff; }
+    pre { background:#0f1a31; color:#f5f2ec; padding:18px; overflow-x:auto; font-family:'IBM Plex Mono',monospace; font-size:14px; line-height:1.65; white-space:pre-wrap; border-left:6px solid var(--acc); }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; min-width:640px; }
+    th, td { border:2px solid var(--navy); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:var(--navy); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+    tr:nth-child(even) td { background:#faf8f4; }
+    .tag { display:inline-block; padding:2px 8px; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:700; }
+    .t-free { background:var(--grn); color:#fff; }
+    .t-lim { background:var(--yel); color:var(--ink); }
+    .t-pro { background:var(--acc); color:#fff; }
+    .kbd { display:inline-block; padding:2px 8px; background:var(--dark); color:var(--yel); font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:13px; border:1px solid var(--navy); }
+    .chk-list { list-style:none; display:grid; gap:10px; }
+    .chk-list label { display:flex; align-items:flex-start; gap:12px; padding:10px 14px; background:var(--bg); border:2px solid var(--line); cursor:pointer; font-weight:600; }
+    .chk-list input { width:20px; height:20px; margin-top:2px; accent-color:var(--acc); }
+    @media print { .topbar, .actions, .cp-btn { display:none !important; } body { background:#fff; } .box { box-shadow:none; break-inside:avoid; } }
+      .box ol, .box ul:not(.chk-list) { margin-left:22px; display:grid; gap:6px; }
+    .box a { color:var(--navy); font-weight:600; overflow-wrap:anywhere; }
+    .note { margin-top:12px; font-weight:600; color:var(--mute); }
+    @media (max-width:600px) { table { min-width:0; font-size:13px; } th, td { padding:8px 6px; } th { font-size:11px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="rehberler/index.html"><b class="osw">EMRAHONLINE</b><span class="mono" style="font-size:13px;">← Tüm Rehberler</span></a>
+      <span class="mono" style="font-size:13px; color:var(--yel);">DAHA İYİ CEVAP · ÜCRETSİZ REHBER</span>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="osw" style="font-size:clamp(34px,5vw,56px); line-height:1.05;">UYDURMASIN DİYE <span class="ser">5 yol, hazır cümleler</span></h1>
+    <p style="margin-top:10px; color:var(--mute); font-size:17px;">ChatGPT, Claude ve Gemini bilmediği yerde tahmin edebiliyor. Bu cümleleri mesajına ekle, sonra kontrol listesinden geç.</p>
+    <div class="actions">
+      <a class="btn btn-acc mono" href="https://youtu.be/WsTvbLaTKU4">▶ VİDEOYU İZLE</a>
+      <a class="btn mono" href="rehberler/pdf/uydurma-onleme-rehberi.pdf" download>↓ PDF İNDİR</a>
+    </div>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">NEDEN UYDURUYOR?</h2></div>
+      <p>Model her seferinde bir sonraki kelime parçasını tahmin ediyor. OpenAI'ın 2025 araştırmasına göre testlerin çoğu "bilmiyorum" cevabına puan vermiyor, bu yüzden modeller tahmin etmeye alışıyor. En çok az bilinen kişilerde, tarihlerde, sayılarda ve kaynaklarda yanılıyor.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">1. BAĞLAMI VER</h2><button class="cp-btn" onclick="kopyala('m1', this)">KOPYALA</button></div>
+      <pre id="m1">Ben [KİM OLDUĞUN]. [NE İÇİN] kullanacağım. Bana [NE İSTEDİĞİN] hazırla.
+Şunları dikkate al: [2-3 BİLGİ].
+Cevap [UZUNLUK] olsun, [KİMİN] anlayacağı sadelikte yaz.</pre>
+      <p class="note">Örnek: "Ben apartman yöneticisiyim. Toplantıda okuyacağım. Bana asansör bakımı için kısa bir konuşma hazırla."</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">2. "BİLMİYORSAN SÖYLE" DE</h2><button class="cp-btn" onclick="kopyala('m2', this)">KOPYALA</button></div>
+      <pre id="m2">Emin olmadığın yerde tahmin etme, "bilmiyorum" yaz. Emin olduğun ve olmadığın kısımları ayrı ayrı göster.</pre>
+      <p class="note">Uydurmayı azaltmaya yardım edebilir, tamamen bitirmez.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">3. KAYNAK İSTE, KENDİN AÇ</h2><button class="cp-btn" onclick="kopyala('m3', this)">KOPYALA</button></div>
+      <pre id="m3">İnternette ara. Her isim, tarih ve sayı için kaynağın linkini yaz. Kaynak bulamadığın bilgiyi cevaba koyma.</pre>
+      <p class="note">Linke tıkla ve bilginin orada yazdığını gör. Link vermesi doğru olduğu anlamına gelmez.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">4. KONU DEĞİŞİNCE YENİ SOHBET AÇ</h2><button class="cp-btn" onclick="kopyala('m4', this)">KOPYALA</button></div>
+      <pre id="m4">Bu sohbette konuştuklarımızı, yeni bir sohbete yapıştırabileceğim şekilde 10 maddede özetle. Verdiğim kuralları da ekle.</pre>
+      <p class="note">Sohbet çok uzayınca model baştaki kuralları kaçırabiliyor. Özeti al, temiz bir sohbette devam et.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">5. İKİNCİ KEZ SOR</h2><button class="cp-btn" onclick="kopyala('m5', this)">KOPYALA</button></div>
+      <pre id="m5">Az önceki cevabını bir denetçi gibi kontrol et. Yanlış ya da kanıtsız olabilecek cümleleri listele, sonra düzeltilmiş halini yaz.</pre>
+      <p class="note">Aynı soruyu yeni bir sohbette tekrar sormak da işe yarar. İki cevap birbirini tutmuyorsa kaynağa bak.</p>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">CEVABI KULLANMADAN ÖNCE</h2></div>
+      <ul class="chk-list">
+        <li><label><input type="checkbox" /> İsimleri, tarihleri ve sayıları başka bir kaynaktan kontrol ettim.</label></li>
+        <li><label><input type="checkbox" /> Verdiği linkleri açtım, bilgi gerçekten orada yazıyor.</label></li>
+        <li><label><input type="checkbox" /> Sağlık, hukuk ve para konularında bir uzmana sordum.</label></li>
+        <li><label><input type="checkbox" /> Güncel bir konuysa internette arama yaptırdım.</label></li>
+      </ul>
+    </section>
+    <section class="box">
+      <div class="box-head"><h2 class="osw">KAYNAKLAR</h2></div>
+      <ul><li><a href="https://openai.com/index/why-language-models-hallucinate/">OpenAI: Dil modelleri neden uydurur (2025)</a></li><li><a href="https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-foundation-models-are-developed">OpenAI: ChatGPT nasıl geliştiriliyor</a></li><li><a href="https://support.google.com/gemini/answer/14143489">Google: Gemini cevaplarını kontrol etme</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">Anthropic: Bağlam penceresi</a></li></ul>
+      <p class="note">Kaynaklar Aralık 2026 tarihli video için okundu. Hazır cümleler benim önerim, sonucu her zaman kendin kontrol et.</p>
+    </section>
+  </main>
+
+  <script>
+    function kopyala(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(txt).then(() => {
+        const eski = btn.innerText;
+        btn.innerText = 'KOPYALANDI ✓';
+        setTimeout(() => btn.innerText = eski, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
