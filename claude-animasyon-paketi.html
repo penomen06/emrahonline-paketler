@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claude ile Ücretsiz Animasyon: Hazır Komutlar | Emrahonline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --dark:#0f1a31; --navy:#14213d; --bg:#f5f2ec; --card:#fff; --acc:#e4572e; --yel:#ffd23f; --grn:#2a9d8f; --ink:#111; --mute:#4b5563; --line:#d8d1c3; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); background-image:linear-gradient(rgba(20,33,61,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,0.06) 1px,transparent 1px); background-size:40px 40px; color:var(--navy); line-height:1.6; }
+    .mono { font-family:'IBM Plex Mono',monospace; }
+    .osw { font-family:'Oswald',sans-serif; text-transform:uppercase; }
+    .ser { font-family:'Instrument Serif',serif; font-style:italic; color:var(--acc); font-weight:400; text-transform:none; }
+    .topbar { background:var(--dark); color:#fff; border-bottom:4px solid var(--acc); padding:14px 24px; }
+    .topbar-in { max-width:1040px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand { text-decoration:none; color:#fff; display:inline-flex; align-items:center; gap:10px; }
+    .brand b { background:var(--acc); padding:4px 12px; font-size:20px; }
+    main { max-width:1040px; margin:0 auto; padding:40px 24px 80px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; }
+    .btn { padding:11px 20px; font-weight:700; text-decoration:none; border:2px solid var(--navy); cursor:pointer; font-size:15px; background:var(--card); color:var(--navy); }
+    .btn-acc { background:var(--acc); color:#fff; border-color:var(--acc); }
+    .box { margin-top:32px; background:var(--card); border:3px solid var(--navy); box-shadow:8px 8px 0 var(--navy); padding:24px; overflow-x:auto; }
+    .box-head { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+    .box-head h2 { font-size:26px; }
+    .cp-btn { padding:6px 14px; background:var(--navy); color:var(--yel); border:none; font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:700; cursor:pointer; }
+    .cp-btn:hover { background:var(--acc); color:#fff; }
+    pre { background:#0f1a31; color:#f5f2ec; padding:18px; overflow-x:auto; font-family:'IBM Plex Mono',monospace; font-size:14px; line-height:1.65; white-space:pre-wrap; border-left:6px solid var(--acc); }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; min-width:640px; }
+    th, td { border:2px solid var(--navy); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:var(--navy); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:12px; }
+    tr:nth-child(even) td { background:#faf8f4; }
+    .tag { display:inline-block; padding:2px 8px; font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:700; }
+    .t-free { background:var(--grn); color:#fff; }
+    .t-lim { background:var(--yel); color:var(--ink); }
+    .t-pro { background:var(--acc); color:#fff; }
+    .kbd { display:inline-block; padding:2px 8px; background:var(--dark); color:var(--yel); font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:13px; border:1px solid var(--navy); }
+    .chk-list { list-style:none; display:grid; gap:10px; }
+    .chk-list label { display:flex; align-items:flex-start; gap:12px; padding:10px 14px; background:var(--bg); border:2px solid var(--line); cursor:pointer; font-weight:600; }
+    .chk-list input { width:20px; height:20px; margin-top:2px; accent-color:var(--acc); }
+    @media print { .topbar, .actions, .cp-btn { display:none !important; } body { background:#fff; } .box { box-shadow:none; break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="index.html"><b class="osw">EMRAHONLINE</b><span class="mono" style="font-size:13px;">← Tüm Paketler</span></a>
+      <span class="mono" style="font-size:13px; color:var(--yel);">CLAUDE ANİMASYON · ÜCRETSİZ KOMUT PAKETİ</span>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="osw" style="font-size:clamp(34px,5vw,56px); line-height:1.05;">CLAUDE İLE ANİMASYON <span class="ser">hazır komutlar</span></h1>
+    <p style="margin-top:10px; color:var(--mute); font-size:17px;">Kopyala, Claude'a yapıştır, MP4 olarak indir. Beş hazır komut, bir kalıp ve paylaşmadan önce bakacağın kontrol listesi. Kayıt yok, ücret yok.</p>
+    <div class="actions">
+      <a class="btn btn-acc mono" href="indir/claude-animasyon-komutlar.txt" download>↓ TÜM KOMUTLARI İNDİR (.TXT)</a>
+      <button class="btn mono" onclick="window.print()">YAZDIR / PDF KAYDET</button>
+    </div>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">NASIL YAPILIR?</h2></div>
+      <ol style="margin-left:22px;"><li><a href="https://claude.ai/">claude.ai</a> adresine ücretsiz hesabınla gir, yeni bir sohbet aç.</li><li>Aşağıdaki komutlardan birini yapıştırıp gönder.</li><li>MP4 dosyasını indir ve baştan sona izle.</li><li>Beğenmediğin yer varsa aynı sohbette yerini ve istediğin sonucu yaz.</li><li>MP4 gelmezse Ayarlar içindeki Capabilities bölümünde dosya oluşturma seçeneğinin açık olduğuna bak.</li></ol>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">1. DERS ANLATIMI: SUYUN YOLCULUĞU</h2><button class="cp-btn" onclick="kopyala('m1', this)">KOPYALA</button></div>
+      <pre id="m1">12 saniyelik, 1280x720 bir çizgi film animasyonu yap. Konu: suyun yolculuğu. Dört sahne sırayla aksın: güneş denizi ısıtsın, buhar yükselsin, buhar buluta dönüşsün, bulut dağın üstüne gidip yağmur yağdırsın ve su nehirle denize dönsün. Düz renkli, sade bir çizim tarzı kullan. Her sahnede tek kelimelik Türkçe bir etiket olsun: ISINMA, BUHARLAŞMA, BULUT, YAĞMUR. Hafif bir doğa sesi ekle. İndirebileceğim bir MP4 dosyası ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">Ücretsiz hesapta denedim, 12 saniyelik sesli MP4 verdi. Bulut bir an yazının altına girdi, nehir de yağmurdan önce akmaya başladı.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">2. MANZARA: GÜN DOĞUMU</h2><button class="cp-btn" onclick="kopyala('m2', this)">KOPYALA</button></div>
+      <pre id="m2">8 saniyelik, 1280x720 bir çizgi film animasyonu yap. Gece başlasın, güneş doğsun, tepenin üstünde bir ağaç büyüsün, gökyüzünden bir kuş geçsin. Düz renkli, sade bir çizim tarzı kullan. Yazı olmasın. İndirebileceğim bir MP4 dosyası ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">Denediğimde ilk sürüm sessiz geldi ve bir yaprak havada durdu. Bunun için sıradaki komuta bak.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">3. DÜZELTTİRMEK</h2><button class="cp-btn" onclick="kopyala('m3', this)">KOPYALA</button></div>
+      <pre id="m3">Aynı animasyonda iki şeyi değiştir: bütün yapraklar dalların ucunda açılsın, videoya kuş sesi ve hafif bir sabah ortamı ekle. Gerisine dokunma. Yeni MP4 dosyasını ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">Ben “ilk yaprak” yazmıştım, yalnızca ilkini düzeltti. O yüzden burada “bütün yapraklar” yazıyor. Aynı sohbette gönder.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">4. AÇILIŞ DUYURUSU</h2><button class="cp-btn" onclick="kopyala('m4', this)">KOPYALA</button></div>
+      <pre id="m4">10 saniyelik, 1080x1920 dikey bir animasyon yap. Bir dükkânın kepengi açılsın, içeride ışıklar yansın, sonra şu yazılar sırayla çıksın: “[DÜKKÂN ADI]”, “[TARİH VE SAAT]”, “[ADRES]”. Renkler: [RENK 1] ve [RENK 2]. Yazılar en az 3 saniye ekranda kalsın. Başka yazı ekleme. İndirebileceğim bir MP4 dosyası ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">Bu komutu henüz denemedim. Köşeli parantezleri kendi bilginle değiştir, tarihi ve adresi videoda harf harf oku.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">5. DOĞUM GÜNÜ</h2><button class="cp-btn" onclick="kopyala('m5', this)">KOPYALA</button></div>
+      <pre id="m5">10 saniyelik, 1080x1920 dikey bir çizgi film animasyonu yap. Balonlar aşağıdan yükselsin, ortada bir pasta belirsin, mumlar tek tek yansın, sonda “İyi ki doğdun [İSİM]!” yazısı çıksın. Düz renkli, sade bir çizim tarzı kullan. İndirebileceğim bir MP4 dosyası ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">Bu komutu henüz denemedim.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">KOMUT KALIBI</h2><button class="cp-btn" onclick="kopyala('m6', this)">KOPYALA</button></div>
+      <pre id="m6">[SÜRE] saniyelik, [GENİŞLİK]x[YÜKSEKLİK] bir animasyon yap. Konu: [KONU]. Sırayla şunlar olsun: [1], [2], [3], [4]. [ÇİZİM TARZI] kullan. İndirebileceğim bir MP4 dosyası ver.</pre>
+      <p style="margin-top:12px; font-weight:600; color:var(--mute);">YouTube için 1280x720, Shorts ve Reels için 1080x1920 yaz.</p>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">PAYLAŞMADAN ÖNCE: KONTROL LİSTESİ</h2></div>
+      <ul class="chk-list">
+        <li><label><input type="checkbox" /> Videoyu baştan sona izledim.</label></li>
+        <li><label><input type="checkbox" /> Sesini kulaklıkla dinledim.</label></li>
+        <li><label><input type="checkbox" /> Yazıları harf harf okudum.</label></li>
+        <li><label><input type="checkbox" /> Yazıların önüne ya da arkasına bir şey girmiyor.</label></li>
+        <li><label><input type="checkbox" /> Boyutu paylaşacağım yere uygun.</label></li>
+      </ul>
+    </section>
+
+    <section class="box">
+      <div class="box-head"><h2 class="osw">BİLMEN GEREKENLER</h2></div>
+      <ul style="margin-left:22px;"><li>Dosya oluşturma ücretsiz planda da var. Resmî sayfa MP4'ü ayrıca saymıyor; benim ücretsiz hesap denememde çalıştı.</li><li>Ücretsiz planda kullanım sınırı var, dolunca beklemen gerekir.</li><li>Bu yöntem düz ve sade çizimler için uygun.</li><li>Aynı komut her seferinde biraz farklı sonuç verebilir.</li></ul>
+      <p style="margin-top:12px; color:var(--mute);">30 Aralık 2026'da bakıldı, değişebilir: <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Claude'da dosya oluşturma</a></p>
+    </section>
+  </main>
+
+  <script>
+    function kopyala(id, btn) {
+      const txt = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(txt).then(() => {
+        const eski = btn.innerText;
+        btn.innerText = 'KOPYALANDI ✓';
+        setTimeout(() => btn.innerText = eski, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
