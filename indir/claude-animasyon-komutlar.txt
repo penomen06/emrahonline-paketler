@@ -1,0 +1,25 @@
+﻿CLAUDE İLE ÜCRETSİZ ANİMASYON, HAZIR KOMUTLAR (Emrahonline, 30 Aralık 2026)
+
+1. DERS ANLATIMI: SUYUN YOLCULUĞU
+12 saniyelik, 1280x720 bir çizgi film animasyonu yap. Konu: suyun yolculuğu. Dört sahne sırayla aksın: güneş denizi ısıtsın, buhar yükselsin, buhar buluta dönüşsün, bulut dağın üstüne gidip yağmur yağdırsın ve su nehirle denize dönsün. Düz renkli, sade bir çizim tarzı kullan. Her sahnede tek kelimelik Türkçe bir etiket olsun: ISINMA, BUHARLAŞMA, BULUT, YAĞMUR. Hafif bir doğa sesi ekle. İndirebileceğim bir MP4 dosyası ver.
+Not: Ücretsiz hesapta denedim, 12 saniyelik sesli MP4 verdi. Bulut bir an yazının altına girdi, nehir de yağmurdan önce akmaya başladı.
+
+2. MANZARA: GÜN DOĞUMU
+8 saniyelik, 1280x720 bir çizgi film animasyonu yap. Gece başlasın, güneş doğsun, tepenin üstünde bir ağaç büyüsün, gökyüzünden bir kuş geçsin. Düz renkli, sade bir çizim tarzı kullan. Yazı olmasın. İndirebileceğim bir MP4 dosyası ver.
+Not: Denediğimde ilk sürüm sessiz geldi ve bir yaprak havada durdu. Bunun için sıradaki komuta bak.
+
+3. DÜZELTTİRMEK
+Aynı animasyonda iki şeyi değiştir: bütün yapraklar dalların ucunda açılsın, videoya kuş sesi ve hafif bir sabah ortamı ekle. Gerisine dokunma. Yeni MP4 dosyasını ver.
+Not: Ben “ilk yaprak” yazmıştım, yalnızca ilkini düzeltti. O yüzden burada “bütün yapraklar” yazıyor. Aynı sohbette gönder.
+
+4. AÇILIŞ DUYURUSU
+10 saniyelik, 1080x1920 dikey bir animasyon yap. Bir dükkânın kepengi açılsın, içeride ışıklar yansın, sonra şu yazılar sırayla çıksın: “[DÜKKÂN ADI]”, “[TARİH VE SAAT]”, “[ADRES]”. Renkler: [RENK 1] ve [RENK 2]. Yazılar en az 3 saniye ekranda kalsın. Başka yazı ekleme. İndirebileceğim bir MP4 dosyası ver.
+Not: Bu komutu henüz denemedim. Köşeli parantezleri kendi bilginle değiştir, tarihi ve adresi videoda harf harf oku.
+
+5. DOĞUM GÜNÜ
+10 saniyelik, 1080x1920 dikey bir çizgi film animasyonu yap. Balonlar aşağıdan yükselsin, ortada bir pasta belirsin, mumlar tek tek yansın, sonda “İyi ki doğdun [İSİM]!” yazısı çıksın. Düz renkli, sade bir çizim tarzı kullan. İndirebileceğim bir MP4 dosyası ver.
+Not: Bu komutu henüz denemedim.
+
+KOMUT KALIBI
+[SÜRE] saniyelik, [GENİŞLİK]x[YÜKSEKLİK] bir animasyon yap. Konu: [KONU]. Sırayla şunlar olsun: [1], [2], [3], [4]. [ÇİZİM TARZI] kullan. İndirebileceğim bir MP4 dosyası ver.
+Not: YouTube için 1280x720, Shorts ve Reels için 1080x1920 yaz.
